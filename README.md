@@ -12,7 +12,7 @@
 
 <div align="center">
   <p>
-    Software engineer and AI/ML researcher focused on systems programming, GPU-accelerated native UIs, and local AI tooling.<br/>
+    Pizduk that is focused on systems programming, GPU-accelerated native UIs, and local AI tooling.<br/>
     Working across low-level <b>Rust</b> (<b>GPUI</b>, <b>Tauri</b>) and modern web stacks (<b>Svelte</b>, <b>React</b>, <b>Astro</b>, <b>TypeScript / JavaScript</b>).
   </p>
 </div>
